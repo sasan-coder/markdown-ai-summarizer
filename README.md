@@ -4,7 +4,7 @@ A lightweight tool for summarizing long-form markdown documents using LLM APIs.
 
 ## Features
 
-- Markdown parsing
+- Markdown parsin g
 - AI-powered summarization
 - FastAPI backend
 - REST API support
